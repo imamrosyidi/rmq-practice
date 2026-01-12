@@ -1,0 +1,14 @@
+{
+  "name": "rmq-lab",
+  "version": "1.0.0",
+  "description": "RabbitMQ learning lab",
+  "keywords": [
+    "rabbitmq"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "dotenv": "^16.0.3"
+  }
+}
